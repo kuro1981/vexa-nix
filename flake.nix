@@ -51,8 +51,8 @@
       inherit (nixpkgs) lib;
       vexaOwner = "vexa-ai";
       vexaRepo = "vexa";
-      vexaRev = "1f6898cf486a0f57ee0544e5e7bd6382f9612a6f";
-      vexaHash = "sha256-jcWB9ORYoUYwVawoiB1QTU6p8dQ6cNzAZ+kK+RWGfg4=";
+      vexaRev = "a82aa498a87bfbb3529c6c150921bed2f3bcf1c0";
+      vexaHash = "sha256-JHy3i+QXFkP2F/lXSJjbiHerdqOn4GtWAv4k3h+iMHY=";
       supportedSystems = [
         "x86_64-linux"
         "aarch64-linux"
